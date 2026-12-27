@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+boto3
+moto[all]
+pydantic
+pytest
+httpx
+python-dotenv
